@@ -92,6 +92,8 @@ usethis::create_from_github(
 # Make sure you're on the correct branch and have no outstanding changes to commit, then run:
 usethis::pr_init("feature/statistical-analysis")
 
+# Once you've added your changes, you can now push the branch to merge with the main
+usethis::pr_push()
 
 
 
