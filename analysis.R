@@ -12,14 +12,14 @@ summary(iris)
 table(iris$Species)
 
 # Visualise morphological variation
-# boxplot(
-  # Sepal.Length ~ Species,
-  # data = iris,
-  # col = c("lightblue", "lightgreen", "salmon"),
-  # xlab = "Species",
-  # ylab = "Sepal length (cm)",
-  # main = "Sepal length by species"
-# )
+ boxplot(
+   Sepal.Length ~ Species,
+   data = iris,
+   col = c("lightblue", "lightgreen", "salmon"),
+   xlab = "Species",
+   ylab = "Sepal length (cm)",
+   main = "Sepal length by species"
+ )
 
 # Test for differences in sepal length between species
 # model <- aov(Sepal.Length ~ Species, data = iris)
@@ -36,13 +36,13 @@ table(iris$Species)
 
 ## Create readme
 usethis::use_readme_md()
+
 # To edit an existing readme, just run:
 usethis::edit_file("README.md")
 
 
 ## Initialise Git
 usethis::use_git()
-
 
 ## Inspect the repo
 usethis::git_sitrep()
