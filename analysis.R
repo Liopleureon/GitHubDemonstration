@@ -95,5 +95,6 @@ usethis::pr_init("feature/statistical-analysis")
 # Once you've added your changes, you can now push the branch to merge with the main
 usethis::pr_push()
 
-
+# Run this once you've merged pull request to finalise the switch
+usethis::pr_finish()
 
