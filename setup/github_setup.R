@@ -15,7 +15,7 @@ install.packages(c("usethis","gitcreds")) # These are 2 separate packages, I jus
 usethis::use_git_config(
   user.name = "Enter your Github username here",
   user.email = "Enter your Github email here"
-)
+  )
 
 
 # 4. Set the default branch name
@@ -46,7 +46,6 @@ gh::gh_whoami()
 # Creating a local R project
 
 usethis::create_project(
-  "C:/Projects/GitHubDemonstration"
+  "C:/Projects/GitHubDemonstration2"
 )
-
 
