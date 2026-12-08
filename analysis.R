@@ -16,7 +16,25 @@ table(iris$Species)
 
 
 
-################################## Git stuff
+#######################################################
+# Now that we have a script we upload it to GitHub
 
 ## Create readme
 usethis::use_readme_md()
+
+
+## Initialise Git
+usethis::use_git()
+
+
+## Inspect the repo
+usethis::git_sitrep()
+
+# Little table of changes
+Githistory <- gert::git_log()
+
+
+## Publishing to GitHub
+usethis::use_github(private=FALSE) # Set the privacy to whatever you need
+
+
