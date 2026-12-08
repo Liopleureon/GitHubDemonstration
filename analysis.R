@@ -21,6 +21,14 @@ table(iris$Species)
   # main = "Sepal length by species"
 # )
 
+# Test for differences in sepal length between species
+# model <- aov(Sepal.Length ~ Species, data = iris)
+
+# summary(model)
+
+# Post-hoc comparisons between species
+# TukeyHSD(model)
+
 
 ### Publishing to GitHub ----------------------------------------------------
 
@@ -78,6 +86,14 @@ usethis::create_from_github(
 # Finally, click push!
 
 
+### Managing Branches and Pull Requests ---------------------------------------
+
+## Creating a branch
+# Make sure you're on the correct branch and have no outstanding changes to commit, then run:
+usethis::pr_init("feature/statistical-analysis")
+
+# Once you've added your changes, you can now push the branch to merge with the main
+usethis::pr_push()
 
 
 
