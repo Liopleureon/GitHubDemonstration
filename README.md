@@ -4,24 +4,11 @@
 <!-- badges: start -->
 <!-- badges: end -->
 
-# Iris Morphology Analysis
+# Repo containing all demonstration files
+Included are:
+- The presentation slides
+- The setup script
+- The example script
+- The gitignore and all necessary files
 
-An example scientific research project demonstrating
-the integration of Git and GitHub with RStudio.
-
-## Objectives
-
-- Explore morphological variation in iris species.
-- Visualise relationships between morphological measurements.
-- Investigate differences between species.
-
-## Dataset
-
-The built-in R iris dataset, containing 150 observations
-across three species.
-
-## Files
-
-- analysis.R: Main statistical analysis.
-- README.md: Project documentation.
 
