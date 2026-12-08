@@ -1,5 +1,6 @@
-# Iris Morphology Analysis
-# Git and GitHub Presentation
+### Git and GitHub Presentation ----------------------------------------------
+
+## Example R script
 
 # Load dataset
 data(iris)
@@ -12,23 +13,22 @@ summary(iris)
 table(iris$Species)
 
 # Visualise morphological variation
- boxplot(
-   Sepal.Length ~ Species,
-   data = iris,
-   col = c("lightblue", "lightgreen", "salmon"),
-   xlab = "Species",
-   ylab = "Sepal length (cm)",
-   main = "Sepal length by species"
- )
+boxplot(
+  Sepal.Length ~ Species,
+  data = iris,
+  col = c("yellow", "lightgreen", "red"),
+  xlab = "Species",
+  ylab = "Sepal length (cm)",
+  main = "Sepal length by species"
+)
 
 # Test for differences in sepal length between species
-# model <- aov(Sepal.Length ~ Species, data = iris)
+model <- aov(Sepal.Length ~ Species, data = iris)
 
-# summary(model)
+summary(model)
 
 # Post-hoc comparisons between species
-# TukeyHSD(model)
-
+TukeyHSD(model)
 
 ### Publishing to GitHub ----------------------------------------------------
 
@@ -44,9 +44,6 @@ usethis::edit_file("README.md")
 ## Initialise Git
 usethis::use_git()
 
-## Inspect the repo
-usethis::git_sitrep()
-
 # Little table of changes
 Githistory <- gert::git_log()
 
@@ -56,6 +53,9 @@ Githistory <- gert::git_log()
 
 usethis::use_github(private=FALSE) # Set the privacy to whatever you need
 
+## Inspect the repo
+usethis::git_sitrep()
+
 usethis::git_remotes() # This checks if the connection is good
 usethis::browse_github() # This opens the repo in GitHub online if it hasn't opened already
 
@@ -64,8 +64,8 @@ usethis::browse_github() # This opens the repo in GitHub online if it hasn't ope
 
 # Running this will open a separate instance of R
 usethis::create_from_github(
-  "YOURUSERNAME/NAMEOFREPOSITORY",
-  destdir = "THE DIRECTORY WHERE YOU WANT TO SAVE IT",
+  "Liopleureon/GitHubDemonstration",
+  destdir = "D:/Projects/GitHubDemonstration",
   fork = FALSE
 )
 
@@ -90,11 +90,12 @@ usethis::create_from_github(
 
 ## Creating a branch
 # Make sure you're on the correct branch and have no outstanding changes to commit, then run:
-usethis::pr_init("feature/statistical-analysis")
+usethis::pr_init("examplebranchfolder/statistical-analysis")
 
 # Once you've added your changes, you can now push the branch to merge with the main
 usethis::pr_push()
 
 # Run this once you've merged pull request to finalise the switch
 usethis::pr_finish()
+
 
